@@ -1,0 +1,21 @@
+ÜÇÜNCÜ TARAF BİLDİRİMLERİ
+
+Bu kurucu saf yönetilen .NET Framework 4.x (Windows x64) uygulaması olarak
+derlenmiştir; harici yerel DLL, gömülü alt kurucu veya çevrimiçi kütüphane
+taşımaz.
+
+1. Microsoft .NET Framework 4.x
+   Windows 10 ve Windows 11 ile birlikte sağlanan sistem çalışma zamanı ve
+   Windows Forms arayüz kütüphanesi kullanılır; pakete ayrıca gömülmez.
+
+2. RFC 1950 / RFC 1951 (zlib / DEFLATE) Biçim ve Algoritma Referansı
+   Yerinde ESM kayıtları ve SWF yazı tiplerinin deterministik sıkıştırılması
+   için saf C# ile yazılmış DEFLATE kodlayıcısı, Jean-loup Gailly ve Mark Adler
+   tarafından tanımlanan açık zlib / RFC 1950–1951 algoritmasını referans alır.
+   https://zlib.net/
+
+3. Oyun ve Mod Hak Sahipleri
+   Fallout 4, Bethesda Softworks / ZeniMax Media Inc. ticari markası ve
+   mülkiyetindedir. Fallout: London, Team FOLON tarafından geliştirilen resmî
+   olmayan bir topluluk modudur. Bu paket hiçbir orijinal oyun veya mod dosyası
+   içermez.

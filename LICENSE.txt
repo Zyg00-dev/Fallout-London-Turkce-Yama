@@ -1,0 +1,46 @@
+FALLOUT: LONDON TÜRKÇE YAMA
+ÜCRETSİZ KULLANIM VE DAĞITIM KOŞULLARI
+
+© 2026 Zyg00. Tüm hakları saklıdır.
+
+1. GENEL BİLGİ
+
+Fallout: London Türkçe Yama, Fallout: London modunu Türkçe olarak deneyimlemek isteyen oyuncular için hazırlanmış, ücretsiz ve resmî olmayan bir topluluk projesidir.
+
+2. KULLANIM İZNİ
+
+Kullanıcılar yamayı ücretsiz olarak indirebilir, kendi cihazlarına kurabilir ve kişisel amaçlarla kullanabilir. Bu izin, yalnızca Zyg00’ın hukuken hak sahibi olduğu özgün proje bileşenleriyle (çeviri metinleri, yama araçları, kurucu betikleri ve özgün görseller) sınırlıdır.
+
+Zyg00’ın hakları bakımından, yamanın kullanıldığı oyun videoları, ekran görüntüleri ve canlı yayınlar paylaşılabilir. Oyun, mod ve platformlara ait üçüncü taraf koşulları geçerliliğini korur.
+
+3. YENİDEN DAĞITIM VE TİCARİ KULLANIM
+
+Yasal olarak Zyg00’a ait özgün proje bileşenleri, yürürlükteki hukukun tanıdığı istisnalar ve üçüncü taraf lisansları saklı kalmak üzere, geliştiricinin yazılı izni olmaksızın:
+
+- Satılamaz veya ücret karşılığında dağıtılamaz.
+- Başka bir kişi veya kuruluşun çalışmasıymış gibi yayınlanamaz.
+- Geliştirici ve telif hakkı bilgileri kaldırılarak dağıtılamaz.
+- Değiştirilmiş sürümleri izinsiz olarak yeniden paketlenip yayınlanamaz.
+- Başka bir ticari veya ücretsiz dağıtım paketine izinsiz olarak dahil edilemez.
+
+4. FİKRÎ MÜLKİYET HAKLARI VE SIFIR OYUN DOSYASI İLKESİ
+
+Bu kurucu, orijinal Fallout 4 veya Fallout: London oyun dosyalarını gömülü olarak taşımaz; yalnızca Türkçe çeviri verileri, eklenen Türkçe font glifleri ve yerinde yama uygulayan kurucu araçlarını içerir.
+
+Fallout 4, Bethesda Softworks / ZeniMax Media Inc. ticari markası ve mülkiyetindedir. Fallout: London, Team FOLON tarafından geliştirilen resmî olmayan bir Fallout 4 modudur. Tüm oyun ve mod varlıkları ilgili hak sahiplerine aittir.
+
+Bu lisans üçüncü taraf içeriklerine mülkiyet veya dağıtım izni vermez. Üçüncü taraf bileşenlerin kendi lisans koşulları geçerliliğini korur (bkz. THIRD_PARTY_NOTICES.txt).
+
+5. RESMÎ BAĞIMSIZLIK
+
+Bu proje resmî bir Bethesda Softworks veya Team FOLON ürünü değildir; söz konusu kuruluşlar tarafından onaylandığı, desteklendiği veya yetkilendirildiği iddia edilmemektedir.
+
+6. SORUMLULUK SINIRLAMASI
+
+Yama mevcut hâliyle, yürürlükteki hukukun izin verdiği ölçüde herhangi bir garanti verilmeden sunulmaktadır.
+
+Oyun veya mod güncellemeleri nedeniyle uyumluluk sorunları oluşabilir. Kullanıcıların kurulum öncesinde oyun kayıt dosyalarını yedeklemeleri önerilir.
+
+7. GELİŞTİRİCİ
+
+Zyg00 — Fallout: London Türkçe Yama
